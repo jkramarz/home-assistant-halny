@@ -1,12 +1,24 @@
 # HALNy GPON for Home Assistant
 
-This custom integration reads **Status → WAN** on the HL-4GQVS once a minute through the ONT’s local web interface. Each poll signs in, reads the page, and signs out. It targets Home Assistant Core 2026.12.
+This custom integration reads **Status → WAN** on the HL-4GQVS once a minute through the ONT’s local web interface. Each poll signs in, reads the page, and signs out. It requires Home Assistant Core 2026.12.2 or later.
 
 ## Install
 
-1. Copy the entire `custom_components/halny_gpon` folder into the Home Assistant configuration directory. The resulting path inside Home Assistant should be `/config/custom_components/halny_gpon/manifest.json`.
-2. Restart Home Assistant, then open **Settings → Devices & services → Add integration → HALNy GPON**.
-3. Enter the ONT’s IP address or hostname and its web login credentials. The defaults are `192.168.33.1` and `useradmin`. Home Assistant itself needs a route to the ONT’s web interface on TCP port 80.
+### HACS
+
+1. In HACS, open **⋮ → Custom repositories**.
+2. Enter `https://github.com/jkramarz/home-assistant-halny`, select **Integration**, and choose **Add**.
+3. Open **HALNy GPON**, choose **Download**, and restart Home Assistant.
+
+If you previously copied the integration manually, download it through HACS to start tracking updates. Keep your existing HALNy integration entry in Home Assistant. For future updates, open the available HALNy GPON update in Home Assistant, select **Install**, and restart when prompted.
+
+### Manual installation
+
+Copy the entire `custom_components/halny_gpon` folder to the Home Assistant configuration directory so that `/config/custom_components/halny_gpon/manifest.json` exists. Restart Home Assistant.
+
+### Configure
+
+For a new installation, open **Settings → Devices & services → Add integration → HALNy GPON**. Enter the ONT’s IP address or hostname and web login credentials. The defaults are `192.168.33.1` and `useradmin`. Home Assistant needs a route to the ONT’s web interface on TCP port 80.
 
 ## Entities
 
