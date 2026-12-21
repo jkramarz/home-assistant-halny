@@ -1,0 +1,52 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to the HALNy ONT",
+        "data": {
+          "host": "IP address or hostname",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update HALNy credentials",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the HALNy web interface from Home Assistant.",
+      "invalid_auth": "The HALNy rejected the username or password.",
+      "invalid_host": "Enter an IPv4 address or hostname for the HALNy.",
+      "login_busy": "The HALNy web interface is busy or temporarily locked. Sign out of any browser session or wait for the lock to expire, then try again.",
+      "unsupported_page": "The HALNy web interface did not return the expected GPON WAN status page."
+    },
+    "abort": {
+      "already_configured": "This HALNy address is already configured.",
+      "reauth_successful": "The HALNy credentials were updated."
+    }
+  },
+  "entity": {
+    "button": {
+      "reboot": { "name": "Reboot" }
+    },
+    "sensor": {
+      "link_status": {
+        "name": "GPON link status",
+        "state": {
+          "online": "Online",
+          "connecting": "Connecting",
+          "offline": "Offline"
+        }
+      },
+      "tx_power": { "name": "Laser transmit power" },
+      "rx_power": { "name": "Laser receive power" },
+      "voltage": { "name": "Laser module voltage" },
+      "current": { "name": "Laser bias current" },
+      "temperature": { "name": "Laser module temperature" }
+    }
+  }
+}
