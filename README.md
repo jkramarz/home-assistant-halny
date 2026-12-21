@@ -6,6 +6,10 @@ This custom integration reads **Status → WAN** on the HL-4GQVS once a minute t
 
 ### HACS
 
+[![Open HALNy GPON in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jkramarz&repository=home-assistant-halny&category=integration)
+
+Use the button to open the repository in HACS, then select **Download** and restart Home Assistant. You can also add it manually in HACS.
+
 1. In HACS, open **⋮ → Custom repositories**.
 2. Enter `https://github.com/jkramarz/home-assistant-halny`, select **Integration**, and choose **Add**.
 3. Open **HALNy GPON**, choose **Download**, and restart Home Assistant.
